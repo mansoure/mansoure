@@ -1,6 +1,6 @@
 ### Open-source systems for enterprise AI agents
 
-I lead the [Concordia Data Systems (CoDS) Lab](https://www.codslab.ca). We build open-source systems that let AI agents work on an organization's data safely, correctly, and at low cost. Since 2025, we have released seven systems and two benchmarks, published at SIGMOD, VLDB, ICDE, EMNLP, and CCS.
+I lead the [Concordia Data Systems (CoDS) Lab](https://www.emansour.com). We build open-source systems that let AI agents work on an organization's data safely, correctly, and at low cost. Since 2025, we have released seven systems and two benchmarks, published at SIGMOD, VLDB, ICDE, EMNLP, and CCS.
 
 **Fix the model, engineer the harness, govern the knowledge.**
 
