@@ -1,43 +1,35 @@
 ### Open-source systems for enterprise AI agents
 
-I lead the [Concordia Data Systems (CoDS) Lab](https://www.emansour.com). We build open-source systems that let AI agents work on an organization's data safely, correctly, and at low cost.
+AI agents fail in organizations when they cannot remember correctly, check their work, or be trusted with data. I lead the [Concordia Data Systems (CoDS) Lab](https://www.emansour.com), where we build open-source systems that solve these problems.
 
-Since I founded the lab in 2019, we have released more than 15 open-source systems and benchmarks, with papers at SIGMOD, VLDB, ICDE, EMNLP, EACL, and CCS. Nine of them, seven systems and two benchmarks, are from 2025 onward and focus on LLMs and AI agents.
+Since 2019, we have released more than 15 systems and benchmarks, including joint work with Google and IBM Research.
 
-**Fix the model, engineer the harness, govern the knowledge.**
+### What we build
 
-[![Lab stars](https://img.shields.io/github/stars/CoDS-GCS?style=flat&label=lab%20stars)](https://github.com/CoDS-GCS)
-
-### Why architecture matters
-
-We tested nine agent frameworks with the same LLM and tasks ([MAFBench](https://github.com/CoDS-GCS/MAFBench), SIGMOD 2027). Orchestration alone changes latency by more than 60x. Communication topology moves coordination success from above 90% to below 30%. No framework supports controlled revision of what agents know. We build the systems that close these gaps.
-
-### Agentic systems
-
-| Program | Systems | What they deliver |
+| System | What it does | Paper |
 |---|---|---|
-| **Governed memory and knowledge** | [MemState](https://github.com/CoDS-GCS/MemState), [Chatty-KG](https://github.com/CoDS-GCS/Chatty-KG) (SIGMOD 2026), [KG-WISE](https://github.com/CoDS-GCS/KG-WISE) (ICDE 2026) | Agent memory that can be revised, and structured recall. Chatty-KG raises F1 from 39 to 80 |
-| **Agent harnesses for data** | [ReSequel](https://github.com/CoDS-GCS/ReSequel) (VLDB 2026), [CatDB](https://github.com/CoDS-GCS/CatDB) (VLDB 2025), [RAGvis](https://github.com/google/ragvis) (EMNLP 2025) | LLM output checked against the actual data, not by the LLM itself. ReSequel is up to 16x faster than native PostgreSQL, MySQL, and DuckDB |
-| **Agent security** | [OCR-APT](https://github.com/CoDS-GCS/OCR-APT) (CCS 2025), built on [MEGR-APT](https://github.com/CoDS-GCS/MEGR-APT-code) (TIFS 2024) | Attack stories reconstructed from audit logs |
-| **Benchmarks** | [MAFBench](https://github.com/CoDS-GCS/MAFBench) (SIGMOD 2027), [Chatty-Gen](https://github.com/CoDS-GCS/Chatty-Gen) (SIGMOD 2025) | Diagnosis of multi-agent frameworks, and dialogue benchmarks for under one dollar |
+| [MAFBench](https://github.com/CoDS-GCS/MAFBench) | Shows how the design of an agent framework affects speed, accuracy, and coordination | [SIGMOD 2027](https://doi.org/10.1145/3856318) |
+| [MemState](https://github.com/CoDS-GCS/MemState) | Prototype of agent memory that can be revised, not only extended | [arXiv 2026](https://arxiv.org/abs/2605.26252) |
+| [Chatty-KG](https://github.com/CoDS-GCS/Chatty-KG) | Agents that answer questions from knowledge graphs in a conversation | [SIGMOD 2026](https://doi.org/10.1145/3786632) |
+| [ReSequel](https://github.com/CoDS-GCS/ReSequel) | Rewrites slow SQL queries with LLMs and checks each rewrite on sampled data | [VLDB 2026](https://www.vldb.org/pvldb/vol19/p2880-fathollahzadeh.pdf) |
+| [CatDB](https://github.com/CoDS-GCS/CatDB) | Generates machine learning pipelines from a data catalog | [VLDB 2025](https://www.vldb.org/pvldb/vol18/p2639-fathollahzadeh.pdf) |
+| [OCR-APT](https://github.com/CoDS-GCS/OCR-APT) | Reconstructs cyberattacks from audit logs | [CCS 2025](https://doi.org/10.1145/3719027.3765219) |
 
-### Industry impact
+### Built with industry
 
-- **Google:** teams at Google and Kaggle adopted [KGLiDS](https://github.com/CoDS-GCS/kglids) (ICDE 2024). The follow-on system, [RAGvis](https://github.com/google/ragvis), was built with Google researchers and is released in Google's GitHub organization.
-- **R&D partners:** IBM Research, National Research Council Canada, National Bank of Canada, RBC Borealis AI, and Qohash.
-- **MIT CSAIL:** technical lead at QCRI on three joint projects, E-Store, Data Civilizer, and Solid, with Michael Stonebraker, Samuel Madden, and Tim Berners-Lee.
-- **Funding:** research programs of CAD 2.8M, with agent research funded through 2030 by NSERC.
-- **Talent:** graduates now at Verily, IBM, Snowflake, National Bank of Canada, and Mila.
+- **Google:** [RAGvis](https://github.com/google/ragvis) automates data analysis. It is released in Google's GitHub organization and built on our [KGLiDS](https://github.com/CoDS-GCS/kglids) platform ([EMNLP 2025](https://aclanthology.org/2025.emnlp-main.836/)).
+- **IBM Research:** [KGpip](https://github.com/CoDS-GCS/kgpip-public) automates machine learning ([VLDB 2022](https://www.vldb.org/pvldb/vol15/p2428-helali.pdf)).
+- **Funded R&D projects:** National Research Council Canada, National Bank of Canada, RBC Borealis AI, and Qohash.
 
-### Community leadership
+### Leadership
 
-- General Co-Chair, IEEE ICDE 2026
-- Demonstration PC Co-Chair, VLDB 2027
-- Editor, ACM SIGMOD Blog
-- Lead of the Agentic Systems session, Dagstuhl Seminar 26161
+- General Chair of [IEEE ICDE 2026](https://icde2026.github.io/panels.html), with Fei Chiang
+- Demo Chair of [VLDB 2027](https://www.vldb.org/2027/officers.html), with Zoi Kaoudi
+- Editor of the ACM SIGMOD Blog ([all service](https://emansour.com/service/))
+- Principal investigator of an NSERC Discovery Grant, and co-PI of an [NSERC CREATE program](https://engsci.utoronto.ca/?p=102344) with McGill, Toronto, and Waterloo
 
 ### Work with us
 
-I welcome R&D partnerships, joint proposals, and invited talks on agent memory, agent harnesses, and agent security. Contact me through my [website](https://www.emansour.com) or [LinkedIn](https://www.linkedin.com/in/emansour).
+I welcome R&D partnerships and joint proposals on agent memory, agent harnesses, and agent security.
 
-[Google Scholar](https://scholar.google.com/citations?user=dqgckDgAAAAJ) | [ORCID](https://orcid.org/0000-0001-6851-6351) | [All repositories](https://github.com/CoDS-GCS)
+[Website](https://www.emansour.com) | [LinkedIn](https://www.linkedin.com/in/emansour) | [Google Scholar](https://scholar.google.com/citations?user=dqgckDgAAAAJ) | [ORCID](https://orcid.org/0000-0001-6851-6351)
