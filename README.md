@@ -1,6 +1,6 @@
 ### Open-source systems for enterprise AI agents
 
-AI agents fail in organizations when they cannot remember correctly, check their work, or be trusted with data. I lead the [Concordia Data Systems (CoDS) Lab](https://www.emansour.com), where we build open-source systems that solve these problems.
+AI agents fail in organizations when they cannot remember correctly, check their work, or be trusted with data. I lead the [Concordia Data Systems (CoDS) Lab](https://codslab.ca), where we build open-source systems that solve these problems.
 
 Since 2019, we have released more than 15 systems and benchmarks, including joint work with Google and IBM Research.
 
@@ -32,4 +32,4 @@ Since 2019, we have released more than 15 systems and benchmarks, including join
 
 I welcome R&D partnerships and joint proposals on agent memory, agent harnesses, and agent security.
 
-[Website](https://www.emansour.com) | [LinkedIn](https://www.linkedin.com/in/emansour) | [Google Scholar](https://scholar.google.com/citations?user=dqgckDgAAAAJ) | [ORCID](https://orcid.org/0000-0001-6851-6351)
+[Lab website](https://codslab.ca) | [Personal website](https://www.emansour.com) | [LinkedIn](https://www.linkedin.com/in/emansour) | [Google Scholar](https://scholar.google.com/citations?user=dqgckDgAAAAJ) | [ORCID](https://orcid.org/0000-0001-6851-6351)
